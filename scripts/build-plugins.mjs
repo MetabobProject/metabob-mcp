@@ -46,7 +46,6 @@ export function generate() {
       repository: src.repository,
       license: src.license,
       keywords: src.keywords,
-      hooks: './hooks/hooks.json',
       userConfig,
     }),
     'plugin/.mcp.json': json({ mcpServers: { [src.server.name]: { ...launcher, env: claudeEnv } } }),
